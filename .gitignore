@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+
+# Temp / Videos
+*.mp4
+*.dav
+*.avi
+*.mkv
