@@ -1,0 +1,11 @@
+cctv-review-system/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── assets/
+│   ├── screenshots/
+│   ├── diagrams/
+│   └── docs/
